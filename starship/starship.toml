@@ -1,4 +1,5 @@
 command_timeout = 10000
+scan_timeout = 100
 continuation_prompt = '▶▶ '
 
 [character]
