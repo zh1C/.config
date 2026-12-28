@@ -33,6 +33,9 @@ patch:
     # 预设选项：（可被皮肤覆盖；如果皮肤没写，则默认使用这些属性。）
     text_orientation: horizontal  # horizontal | vertical
     inline_preedit: true
+    memorize_size: true           # 候选框贴近屏幕边缘时吸附，减少位置跳动
+    show_paging: true             # 显示上下翻页可用的小箭头提示
+    translucency: true            # 磨砂背景（配合半透明底色生效）
     corner_radius: 10
     hilited_corner_radius: 0
     border_height: 0
