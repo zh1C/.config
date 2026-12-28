@@ -412,7 +412,7 @@ patch:
       font_point: 21                               # 候选文字大小
       label_font_point: 15                         # 候选编号大小
       line_spacing: 10                             # 行间距(适用于竖排)
-      font_face: "LXGW WenKai,Hack Nerd Font Mono"     # 候选词字体
+      font_face: "Hack Nerd Font Mono, LXGW WenKai Mono"     # 候选词字体
       text_color: 0xA1A095                     # 拼音行文字颜色
       border_color: 0xf02A1F00                 # 边框颜色
       label_color: 0xCC8947                    # 预选栏编号颜色
