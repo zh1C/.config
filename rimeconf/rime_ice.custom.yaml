@@ -11,6 +11,14 @@ patch:
   translator/contextual_suggestions: false
   translator/max_homophones: 8
 
+  # 启用冷词降频/隐藏/删词插件
+  engine/processors/@after 0: lua_processor@*cold_word_drop.processor
+  engine/filters/@before last: lua_filter@*cold_word_drop.filter
+  cold_word_reduce/idx: 4
+  key_binder/reduce_freq_cand: "Control+r"  # 当前编码降频到第 4 位（释放 Ctrl+j 给 Vim 选词）
+  key_binder/hide_cand: "Control+x"         # 当前编码隐藏
+  key_binder/drop_cand: "Control+d"         # 全局永久隐藏
+
   # 模糊音（追加到默认 speller/algebra，保留上游的辅码 ` 和自动纠错）
   speller/algebra/+:
     # 声母
