@@ -6,6 +6,9 @@ patch:
     com.microsoft.VSCode:
       ascii_mode: true   # 初始爲西文模式
       vim_mode: true
+    com.mitchellh.ghostty:
+      ascii_mode: true
+      vim_mode: true
     #md.obsidian:
     #  ascii_mode: true   # 初始爲西文模式
     #  vim_mode: true

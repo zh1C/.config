@@ -40,3 +40,6 @@ alias cfr='java -jar /opt/homebrew/Cellar/cfr-decompiler/0.152/libexec/cfr-0.152
 
 # git log --graph alias
 alias glg='serie'
+
+# 更新 Rime 雾凇词库并重新部署
+alias uprime='bash "$HOME/.config/plum/rime-install" iDvel/rime-ice:others/recipes/all_dicts && "/Library/Input Methods/Squirrel.app/Contents/MacOS/Squirrel" --reload'
